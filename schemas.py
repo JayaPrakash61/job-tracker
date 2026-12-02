@@ -20,3 +20,5 @@ class JobApplication(BaseModel):
     status: ApplicationStatus = ApplicationStatus.saved
     date_applied: Optional[date] = None
     notes: Optional[str] = None
+class JobApplicationOut(JobApplication):
+    id: int
